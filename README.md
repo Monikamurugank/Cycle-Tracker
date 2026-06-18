@@ -1,4 +1,4 @@
-# 🌸 CycleTrack — Menstrual Cycle Tracker
+#  CycleTrack — Menstrual Cycle Tracker
 
 A full-stack web application to track menstrual cycles, predict next periods, and log daily moods.
 
@@ -21,12 +21,12 @@ A full-stack web application to track menstrual cycles, predict next periods, an
 
 ## Features
 
-- 🔐 **Auth** — Register, login, JWT-protected routes, logout
-- 🩸 **Period Tracking** — Log start/end dates, flow level, symptoms, pain level, notes (full CRUD)
-- 🔮 **Predictions** — Next cycle prediction using average of last 3-6 cycles with confidence level
-- 😊 **Mood Board** — Log daily moods & journal entries, view mood trends chart
-- 🌙 **Dark Mode** — System-aware dark/light toggle
-- 📱 **Responsive** — Mobile-first design
+-  **Auth** — Register, login, JWT-protected routes, logout
+-  **Period Tracking** — Log start/end dates, flow level, symptoms, pain level, notes (full CRUD)
+-  **Predictions** — Next cycle prediction using average of last 3-6 cycles with confidence level
+-  **Mood Board** — Log daily moods & journal entries, view mood trends chart
+-  **Dark Mode** — System-aware dark/light toggle
+-  **Responsive** — Mobile-first design
 
 ---
 
